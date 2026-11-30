@@ -71,7 +71,7 @@ Each user persona must focus on a distinct feature dimension:
 {
   "User ID": "<user_id>",
   "Profiles": {
-    "price_sensitivityq": {
+    "price_sensitivity": {
       "persona": "<3–4 natural sentences>",
       "representative_items":[ 
         {"item_id1": "<parent_asin>", "title": "<item title>", "category": "<item category>"},
